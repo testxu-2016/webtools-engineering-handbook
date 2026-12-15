@@ -1,0 +1,50 @@
+site_name: Web Tools Engineering Handbook
+site_description: Independent browser-first documentation and verification checklists for 43 focused online utilities and calculators.
+site_url: https://webtools-engineering-handbook.readthedocs.io/en/latest/
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - "Concrete Estimator Hub": concreteestimatorhub-guide.md
+  - "2KBuilder": 2kbuilder-guide.md
+  - "VocalRemoverHub": vocalremoverhub-guide.md
+  - "ImmigrationCaseStatus": immigrationcasestatus-guide.md
+  - "ReelOnyx": reelonyx-guide.md
+  - "Image to Image Online": imagetoimage-guide.md
+  - "VidPrompt": vidprompt-guide.md
+  - "ReelWipe": reelwipe-guide.md
+  - "FreeClipping": freeclipping-guide.md
+  - "VocalPure": vocalpure-guide.md
+  - "CanvasGen": canvasgen-guide.md
+  - "Facetrix": facetrix-guide.md
+  - "AstroCartoChart": astrocartochart-guide.md
+  - "LyricForge": lyricforge-guide.md
+  - "AIRAP Video": airap-video-guide.md
+  - "ThumbAudit": thumbaudit-guide.md
+  - "CoinIDValue": coinidvalue-guide.md
+  - "LyricVideo": lyricvideo-guide.md
+  - "DenoiseOnline": denoiseonline-guide.md
+  - "DigitalWeddingInvitations": digitalweddinginvitations-guide.md
+  - "ProseCheck": prosecheck-guide.md
+  - "StoreReceipt": storereceipt-guide.md
+  - "ForestMeta": forestmeta-guide.md
+  - "PhotoTo3DModel": phototo3dmodel-guide.md
+  - "Hotel Lobby Maker": hotellobbymaker-guide.md
+  - "Adlensly": adlensly-guide.md
+  - "Image Prompt Studio": promptfromimages-guide.md
+  - "Cork7 Runbook": cork7-guide.md
+  - "FruitTradeCalc": fruittradecalc-guide.md
+  - "CardReading Online": cardreading-guide.md
+  - "Krillion Answers": krillion-answers-guide.md
+  - "SongKeyFinder": songkeyfinder-guide.md
+  - "RobloxCodesHub": robloxshirtmaker-guide.md
+  - "ScanAI": scanai-guide.md
+  - "Atlas Jewel Lab": timelessjewel-guide.md
+  - "FillDoors": filldoors-guide.md
+  - "Browser Games Daily": browsergamesdaily-guide.md
+  - "ShikakuGrid": shikakugrid-guide.md
+  - "LoopPoint": looppoint-guide.md
+  - "TimesheetPay": timesheetpay-guide.md
+  - "RemodelCalcHub": remodelcalchub-guide.md
+  - "FeeStitch": feestitch-guide.md
+  - "NeatWorksheets": neatworksheets-guide.md
